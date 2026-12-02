@@ -1,0 +1,301 @@
+order_date,order_id,category,product,quantity,unit_price,discount,region,payment_method,sales
+2025-01-21,ORD0136,Food,Pizza,4,60.0,15.0,West,UPI,204.0
+2025-06-20,ORD0067,Snacks,Garlic Bread,4,60.0,5.0,East,Card,228.0
+2025-06-15,ORD0059,Desserts,Cake,4,90.0,15.0,North,Card,306.0
+2025-04-05,ORD0083,Beverages,Tea,1,250.0,10.0,North,Card,225.0
+2025-02-16,ORD0153,Beverages,Juice,5,150.0,10.0,West,Cash,675.0
+2025-01-17,ORD0062,Snacks,Fries,3,180.0,15.0,South,Online,459.0
+2025-01-04,ORD0234,Food,Pizza,2,120.0,5.0,West,Cash,228.0
+2025-06-25,ORD0123,Desserts,Brownie,3,90.0,10.0,North,Card,243.0
+2025-02-02,ORD0221,Food,Pizza,5,120.0,0.0,South,Cash,600.0
+2025-12-17,ORD0175,Food,Burger,5,60.0,15.0,South,UPI,255.0
+2025-03-31,ORD0086,Desserts,Brownie,5,220.0,10.0,South,Card,990.0
+2025-08-27,ORD0059,Snacks,Nachos,3,90.0,10.0,East,UPI,243.0
+2025-09-03,ORD0190,Desserts,Cake,4,120.0,5.0,West,Online,456.0
+2025-06-30,ORD0085,Snacks,Wrap,2,250.0,15.0,West,Card,425.0
+2025-11-19,ORD0063,Desserts,Cake,4,180.0,0.0,East,Cash,720.0
+2025-02-10,ORD0238,Snacks,Nachos,4,150.0,0.0,North,Cash,600.0
+2025-03-27,ORD0124,Desserts,Brownie,2,150.0,5.0,West,Card,285.0
+2025-04-03,ORD0013,Food,Pasta,2,220.0,10.0,East,Cash,396.0
+2025-02-19,ORD0127,Snacks,Garlic Bread,1,90.0,15.0,East,Cash,76.5
+2025-04-18,ORD0118,Beverages,Tea,1,180.0,5.0,East,Cash,171.0
+2025-04-25,ORD0221,Desserts,Ice Cream,3,250.0,10.0,West,Cash,675.0
+2025-10-07,ORD0182,Beverages,Coffee,3,180.0,5.0,West,Online,513.0
+2025-04-21,ORD0049,Food,Pasta,1,150.0,15.0,East,UPI,127.5
+2025-11-16,ORD0039,Snacks,Garlic Bread,3,90.0,10.0,East,Online,243.0
+2025-10-10,ORD0154,Snacks,Garlic Bread,4,90.0,5.0,East,Cash,342.0
+2025-11-26,ORD0013,Desserts,Cake,2,250.0,15.0,South,Card,425.0
+2025-02-08,ORD0082,Beverages,Coffee,2,150.0,0.0,South,UPI,300.0
+2025-12-26,ORD0036,Snacks,Fries,2,120.0,15.0,East,Cash,204.0
+2025-08-13,ORD0006,Desserts,Cake,3,120.0,0.0,North,Online,360.0
+2025-12-25,ORD0235,Beverages,Juice,2,180.0,0.0,South,Cash,360.0
+2025-05-10,ORD0023,Beverages,Juice,4,150.0,15.0,East,UPI,510.0
+2025-12-14,ORD0003,Food,Pizza,2,180.0,10.0,West,Card,324.0
+2025-08-03,ORD0238,Food,Pizza,3,90.0,15.0,East,UPI,229.5
+2025-01-27,ORD0049,Desserts,Pastry,2,180.0,10.0,South,Cash,324.0
+2025-05-30,ORD0209,Snacks,Wrap,1,150.0,10.0,South,Cash,135.0
+2025-02-20,ORD0008,Food,Sandwich,4,250.0,0.0,East,Card,1000.0
+2025-12-10,ORD0040,Snacks,Garlic Bread,2,90.0,0.0,East,Card,180.0
+2025-04-22,ORD0029,Snacks,Wrap,2,90.0,0.0,North,Card,180.0
+2025-03-23,ORD0181,Beverages,Coffee,4,150.0,0.0,East,Online,600.0
+2025-07-21,ORD0159,Desserts,Pastry,5,150.0,0.0,South,UPI,750.0
+2025-06-05,ORD0122,Food,Pasta,4,180.0,5.0,East,Cash,684.0
+2025-02-05,ORD0062,Snacks,Wrap,5,120.0,10.0,West,UPI,540.0
+2025-10-26,ORD0023,Desserts,Brownie,5,250.0,15.0,West,UPI,1062.5
+2025-11-05,ORD0146,Beverages,Juice,3,150.0,5.0,East,UPI,427.5
+2025-09-29,ORD0059,Food,Sandwich,4,60.0,15.0,South,Card,204.0
+2025-08-14,ORD0151,Snacks,Wrap,2,60.0,15.0,South,Online,102.0
+2025-05-27,ORD0176,Beverages,Tea,3,250.0,15.0,North,Online,637.5
+2025-07-17,ORD0217,Snacks,Garlic Bread,3,60.0,5.0,West,Card,171.0
+2025-07-10,ORD0126,Desserts,Cake,5,250.0,0.0,West,Online,1250.0
+2025-03-02,ORD0002,Snacks,Fries,5,90.0,15.0,West,UPI,382.5
+2025-01-30,ORD0072,Snacks,Nachos,3,60.0,0.0,South,Online,180.0
+2025-04-03,ORD0218,Food,Burger,4,120.0,5.0,South,Online,456.0
+2025-06-15,ORD0136,Beverages,Cold Coffee,2,180.0,0.0,West,UPI,360.0
+2025-02-28,ORD0158,Beverages,Cold Coffee,5,120.0,10.0,East,Cash,540.0
+2025-02-08,ORD0117,Beverages,Tea,3,220.0,10.0,East,Online,594.0
+2025-11-07,ORD0042,Food,Sandwich,3,180.0,0.0,South,Cash,540.0
+2025-05-17,ORD0229,Desserts,Cake,4,120.0,0.0,South,Online,480.0
+2025-08-02,ORD0198,Food,Sandwich,4,180.0,5.0,East,Online,684.0
+2025-07-11,ORD0254,Desserts,Cake,1,250.0,5.0,West,Cash,237.5
+2025-09-26,ORD0219,Desserts,Brownie,2,120.0,15.0,South,UPI,204.0
+2025-09-28,ORD0075,Snacks,Garlic Bread,1,90.0,0.0,West,Cash,90.0
+2025-04-19,ORD0065,Desserts,Pastry,4,120.0,15.0,North,UPI,408.0
+2025-11-06,ORD0064,Beverages,Coffee,1,220.0,5.0,South,Cash,209.0
+2025-05-16,ORD0235,Snacks,Garlic Bread,2,90.0,15.0,West,Card,153.0
+2025-11-01,ORD0143,Beverages,Coffee,3,250.0,0.0,West,Cash,750.0
+2025-05-28,ORD0116,Beverages,Juice,4,180.0,0.0,West,UPI,720.0
+2025-02-10,ORD0247,Snacks,Wrap,3,180.0,0.0,South,Cash,540.0
+2025-10-05,ORD0154,Beverages,Cold Coffee,5,120.0,0.0,West,Card,600.0
+2025-01-12,ORD0232,Food,Burger,5,250.0,15.0,West,UPI,1062.5
+2025-10-09,ORD0252,Beverages,Tea,1,60.0,0.0,West,UPI,60.0
+2025-01-16,ORD0021,Snacks,Wrap,5,120.0,0.0,North,Online,600.0
+2025-03-17,ORD0093,Food,Pasta,4,120.0,0.0,East,UPI,480.0
+2025-08-09,ORD0188,Beverages,Cold Coffee,4,150.0,15.0,West,Cash,510.0
+2025-12-10,ORD0208,Food,Pizza,1,150.0,10.0,West,UPI,135.0
+2025-05-30,ORD0038,Desserts,Pastry,4,90.0,10.0,North,UPI,324.0
+2025-02-14,ORD0082,Beverages,Coffee,4,90.0,10.0,West,Cash,324.0
+2025-03-27,ORD0140,Beverages,Juice,3,60.0,10.0,North,Card,162.0
+2025-11-24,ORD0204,Food,Pasta,1,180.0,10.0,South,UPI,162.0
+2025-09-23,ORD0029,Desserts,Ice Cream,3,120.0,0.0,East,UPI,360.0
+2025-02-06,ORD0154,Desserts,Ice Cream,5,150.0,15.0,South,UPI,637.5
+2025-05-21,ORD0076,Snacks,Fries,4,180.0,10.0,East,Card,648.0
+2025-04-07,ORD0056,Beverages,Tea,1,180.0,10.0,North,Online,162.0
+2025-03-06,ORD0132,Food,Sandwich,5,150.0,0.0,East,UPI,750.0
+2025-11-05,ORD0106,Snacks,Fries,5,180.0,15.0,East,Cash,765.0
+2025-08-14,ORD0163,Desserts,Cake,1,180.0,0.0,East,Cash,180.0
+2025-03-07,ORD0081,Desserts,Cake,5,180.0,0.0,South,Cash,900.0
+2025-08-26,ORD0210,Food,Burger,3,180.0,15.0,South,UPI,459.0
+2025-05-31,ORD0020,Beverages,Tea,3,120.0,0.0,South,UPI,360.0
+2025-01-23,ORD0220,Snacks,Garlic Bread,3,90.0,0.0,South,Card,270.0
+2025-06-14,ORD0008,Snacks,Fries,4,220.0,10.0,East,Cash,792.0
+2025-03-09,ORD0188,Beverages,Juice,5,120.0,0.0,South,Cash,600.0
+2025-03-31,ORD0089,Snacks,Fries,4,150.0,15.0,South,Cash,510.0
+2025-11-17,ORD0098,Snacks,Wrap,5,90.0,5.0,South,Online,427.5
+2025-09-17,ORD0005,Beverages,Juice,5,150.0,0.0,North,Card,750.0
+2025-02-18,ORD0180,Snacks,Nachos,1,150.0,15.0,East,Cash,127.5
+2025-11-07,ORD0043,Beverages,Tea,2,180.0,5.0,West,UPI,342.0
+2025-07-29,ORD0169,Food,Burger,4,150.0,0.0,South,Online,600.0
+2025-11-16,ORD0185,Desserts,Cake,3,120.0,10.0,West,Online,324.0
+2025-09-30,ORD0216,Desserts,Ice Cream,1,250.0,5.0,East,UPI,237.5
+2025-05-04,ORD0181,Food,Pizza,1,150.0,0.0,North,Online,150.0
+2025-07-15,ORD0077,Snacks,Garlic Bread,3,220.0,10.0,South,Card,594.0
+2025-07-13,ORD0189,Food,Sandwich,4,220.0,5.0,North,UPI,836.0
+2025-09-20,ORD0211,Snacks,Wrap,1,150.0,10.0,North,Online,135.0
+2025-04-01,ORD0081,Food,Sandwich,1,250.0,15.0,South,UPI,212.5
+2025-05-02,ORD0032,Snacks,Wrap,1,60.0,10.0,South,UPI,54.0
+2025-03-31,ORD0227,Snacks,Nachos,3,250.0,10.0,West,UPI,675.0
+2025-04-19,ORD0038,Snacks,Wrap,1,220.0,0.0,North,Cash,220.0
+2025-02-28,ORD0152,Desserts,Cake,3,150.0,0.0,West,Card,450.0
+2025-01-14,ORD0061,Beverages,Tea,3,220.0,5.0,North,Cash,627.0
+2025-12-10,ORD0033,Desserts,Cake,3,150.0,15.0,North,UPI,382.5
+2025-01-28,ORD0198,Beverages,Coffee,4,90.0,5.0,East,UPI,342.0
+2025-11-21,ORD0037,Snacks,Fries,3,220.0,0.0,West,Online,660.0
+2025-01-02,ORD0171,Desserts,Ice Cream,4,90.0,10.0,East,Online,324.0
+2025-10-11,ORD0177,Beverages,Coffee,4,120.0,15.0,North,Online,408.0
+2025-04-30,ORD0016,Desserts,Cake,5,150.0,15.0,North,UPI,637.5
+2025-07-08,ORD0045,Desserts,Brownie,4,220.0,0.0,South,Online,880.0
+2025-04-14,ORD0203,Food,Sandwich,3,120.0,10.0,South,Card,324.0
+2025-06-29,ORD0130,Food,Burger,3,150.0,5.0,West,Card,427.5
+2025-06-14,ORD0031,Food,Pizza,2,60.0,5.0,South,UPI,114.0
+2025-07-13,ORD0253,Food,Pasta,3,60.0,0.0,North,Online,180.0
+2025-05-24,ORD0068,Beverages,Tea,1,60.0,0.0,West,Cash,60.0
+2025-07-15,ORD0002,Desserts,Brownie,5,60.0,0.0,North,UPI,300.0
+2025-10-29,ORD0236,Desserts,Pastry,5,250.0,5.0,North,UPI,1187.5
+2025-06-08,ORD0005,Beverages,Juice,1,220.0,15.0,South,Cash,187.0
+2025-05-12,ORD0142,Snacks,Wrap,4,220.0,15.0,South,UPI,748.0
+2025-02-18,ORD0254,Desserts,Cake,1,60.0,0.0,East,Cash,60.0
+2025-05-12,ORD0148,Food,Sandwich,4,60.0,10.0,West,Cash,216.0
+2025-02-15,ORD0150,Snacks,Garlic Bread,1,90.0,0.0,West,Online,90.0
+2025-03-08,ORD0099,Desserts,Cake,3,150.0,10.0,South,UPI,405.0
+2025-12-14,ORD0033,Desserts,Brownie,4,120.0,0.0,West,Card,480.0
+2025-02-02,ORD0147,Desserts,Cake,4,150.0,5.0,East,Online,570.0
+2025-06-25,ORD0229,Desserts,Brownie,3,90.0,10.0,North,Online,243.0
+2025-11-01,ORD0024,Food,Sandwich,5,220.0,5.0,West,Online,1045.0
+2025-12-14,ORD0225,Desserts,Cake,4,120.0,15.0,North,UPI,408.0
+2025-02-23,ORD0106,Snacks,Wrap,2,60.0,5.0,East,Online,114.0
+2025-03-01,ORD0137,Beverages,Coffee,4,220.0,15.0,West,Online,748.0
+2025-05-16,ORD0043,Desserts,Brownie,4,250.0,10.0,North,Cash,900.0
+2025-07-22,ORD0159,Food,Sandwich,2,60.0,0.0,South,Cash,120.0
+2025-12-17,ORD0047,Beverages,Coffee,4,150.0,10.0,South,Card,540.0
+2025-03-17,ORD0070,Beverages,Cold Coffee,5,220.0,5.0,West,Cash,1045.0
+2025-03-02,ORD0185,Snacks,Garlic Bread,5,180.0,5.0,North,Cash,855.0
+2025-04-03,ORD0013,Food,Pizza,4,220.0,0.0,East,Online,880.0
+2025-11-16,ORD0115,Beverages,Coffee,4,120.0,0.0,South,Online,480.0
+2025-01-11,ORD0152,Beverages,Cold Coffee,2,120.0,5.0,North,Cash,228.0
+2025-05-19,ORD0034,Snacks,Nachos,4,180.0,0.0,East,Online,720.0
+2025-02-13,ORD0076,Snacks,Nachos,2,90.0,15.0,West,Cash,153.0
+2025-02-27,ORD0088,Food,Pizza,3,90.0,15.0,East,Online,229.5
+2025-12-01,ORD0170,Food,Sandwich,2,180.0,10.0,North,Card,324.0
+2025-01-01,ORD0250,Snacks,Nachos,2,180.0,10.0,North,Cash,324.0
+2025-04-28,ORD0214,Food,Pizza,1,60.0,5.0,South,UPI,57.0
+2025-12-01,ORD0049,Snacks,Garlic Bread,5,150.0,0.0,East,Card,750.0
+2025-08-10,ORD0005,Beverages,Tea,1,120.0,0.0,East,Cash,120.0
+2025-01-27,ORD0014,Snacks,Wrap,1,150.0,5.0,North,UPI,142.5
+2025-06-19,ORD0152,Beverages,Coffee,5,250.0,15.0,East,UPI,1062.5
+2025-12-21,ORD0040,Beverages,Juice,3,60.0,0.0,South,Online,180.0
+2025-05-27,ORD0059,Desserts,Brownie,3,250.0,5.0,East,UPI,712.5
+2025-07-12,ORD0217,Food,Burger,4,150.0,0.0,West,Online,600.0
+2025-07-14,ORD0223,Desserts,Brownie,2,220.0,0.0,East,Online,440.0
+2025-08-30,ORD0214,Desserts,Pastry,1,120.0,0.0,North,UPI,120.0
+2025-03-10,ORD0065,Snacks,Fries,4,120.0,0.0,West,Card,480.0
+2025-11-03,ORD0159,Snacks,Nachos,1,220.0,0.0,North,Card,220.0
+2025-12-27,ORD0156,Desserts,Cake,3,180.0,0.0,West,Cash,540.0
+2025-02-22,ORD0048,Beverages,Juice,5,90.0,0.0,North,Card,450.0
+2025-10-26,ORD0142,Beverages,Cold Coffee,5,180.0,0.0,East,Cash,900.0
+2025-10-26,ORD0134,Beverages,Coffee,2,220.0,5.0,North,Cash,418.0
+2025-09-28,ORD0102,Snacks,Garlic Bread,4,120.0,0.0,North,Cash,480.0
+2025-05-16,ORD0192,Beverages,Coffee,4,250.0,0.0,East,Online,1000.0
+2025-06-21,ORD0173,Food,Pasta,3,180.0,5.0,East,Card,513.0
+2025-11-03,ORD0136,Beverages,Coffee,1,120.0,15.0,North,Cash,102.0
+2025-02-25,ORD0186,Food,Sandwich,2,60.0,10.0,West,Online,108.0
+2025-10-30,ORD0195,Food,Pasta,4,180.0,15.0,South,Online,612.0
+2025-12-03,ORD0145,Food,Sandwich,5,90.0,0.0,South,Online,450.0
+2025-09-06,ORD0069,Snacks,Wrap,1,220.0,5.0,South,Card,209.0
+2025-05-05,ORD0194,Desserts,Ice Cream,4,150.0,5.0,South,Cash,570.0
+2025-07-24,ORD0183,Desserts,Brownie,5,150.0,15.0,North,Online,637.5
+2025-01-19,ORD0251,Beverages,Tea,5,90.0,15.0,South,Cash,382.5
+2025-12-07,ORD0039,Desserts,Pastry,3,180.0,15.0,North,Cash,459.0
+2025-05-05,ORD0107,Food,Burger,1,90.0,10.0,North,Cash,81.0
+2025-01-21,ORD0236,Snacks,Nachos,2,120.0,5.0,South,Online,228.0
+2025-10-17,ORD0132,Desserts,Cake,5,220.0,5.0,East,Card,1045.0
+2025-08-29,ORD0241,Snacks,Wrap,5,250.0,15.0,West,Cash,1062.5
+2025-08-16,ORD0004,Food,Sandwich,4,250.0,0.0,South,Cash,1000.0
+2025-01-20,ORD0009,Beverages,Cold Coffee,1,250.0,0.0,South,Cash,250.0
+2025-10-02,ORD0203,Desserts,Pastry,1,150.0,15.0,West,Card,127.5
+2025-08-21,ORD0092,Beverages,Cold Coffee,3,90.0,0.0,East,Cash,270.0
+2025-10-17,ORD0133,Beverages,Coffee,3,220.0,0.0,West,Card,660.0
+2025-10-29,ORD0110,Food,Pizza,1,220.0,5.0,West,Cash,209.0
+2025-03-19,ORD0105,Beverages,Juice,4,250.0,0.0,West,Cash,1000.0
+2025-03-18,ORD0240,Food,Sandwich,3,180.0,15.0,West,Online,459.0
+2025-12-04,ORD0024,Beverages,Juice,1,60.0,15.0,South,Cash,51.0
+2025-07-13,ORD0197,Desserts,Pastry,1,150.0,0.0,South,UPI,150.0
+2025-06-09,ORD0227,Desserts,Pastry,3,150.0,5.0,South,Cash,427.5
+2025-04-15,ORD0168,Desserts,Pastry,4,220.0,15.0,North,Card,748.0
+2025-08-22,ORD0101,Beverages,Juice,5,120.0,10.0,East,UPI,540.0
+2025-10-03,ORD0041,Snacks,Wrap,3,120.0,0.0,East,Cash,360.0
+2025-01-01,ORD0175,Food,Pizza,2,60.0,5.0,West,UPI,114.0
+2025-07-21,ORD0120,Beverages,Coffee,5,220.0,10.0,North,Card,990.0
+2025-12-29,ORD0039,Food,Pizza,3,220.0,10.0,South,Card,594.0
+2025-04-13,ORD0092,Beverages,Tea,2,60.0,0.0,North,Online,120.0
+2025-04-13,ORD0246,Snacks,Wrap,3,150.0,0.0,West,Cash,450.0
+2025-11-17,ORD0068,Beverages,Coffee,1,150.0,15.0,South,Online,127.5
+2025-01-23,ORD0046,Snacks,Nachos,2,150.0,0.0,North,UPI,300.0
+2025-05-26,ORD0174,Beverages,Tea,3,250.0,0.0,East,Online,750.0
+2025-06-17,ORD0051,Desserts,Pastry,5,90.0,0.0,West,Card,450.0
+2025-10-19,ORD0235,Beverages,Cold Coffee,4,120.0,0.0,West,Online,480.0
+2025-02-17,ORD0220,Beverages,Cold Coffee,4,90.0,0.0,North,Online,360.0
+2025-06-08,ORD0251,Snacks,Nachos,3,90.0,0.0,South,Card,270.0
+2025-02-25,ORD0233,Snacks,Fries,1,250.0,15.0,North,Cash,212.5
+2025-10-15,ORD0063,Beverages,Cold Coffee,2,250.0,0.0,South,Card,500.0
+2025-08-19,ORD0055,Snacks,Fries,5,60.0,0.0,East,Online,300.0
+2025-07-01,ORD0088,Beverages,Tea,1,180.0,0.0,South,Online,180.0
+2025-05-24,ORD0120,Desserts,Brownie,5,90.0,5.0,North,Online,427.5
+2025-02-25,ORD0225,Snacks,Garlic Bread,4,90.0,0.0,East,UPI,360.0
+2025-12-03,ORD0188,Beverages,Tea,2,120.0,10.0,North,Card,216.0
+2025-08-25,ORD0165,Desserts,Pastry,4,90.0,5.0,North,UPI,342.0
+2025-04-27,ORD0224,Beverages,Coffee,5,150.0,10.0,North,Card,675.0
+2025-06-01,ORD0165,Food,Sandwich,1,250.0,10.0,North,Online,225.0
+2025-09-23,ORD0097,Food,Burger,1,180.0,5.0,South,UPI,171.0
+2025-09-20,ORD0106,Beverages,Cold Coffee,4,220.0,15.0,West,Card,748.0
+2025-06-18,ORD0132,Snacks,Nachos,5,150.0,5.0,West,Online,712.5
+2025-04-21,ORD0023,Food,Pizza,1,60.0,15.0,North,Online,51.0
+2025-08-29,ORD0190,Beverages,Coffee,4,60.0,15.0,North,Cash,204.0
+2025-08-29,ORD0167,Desserts,Cake,1,90.0,5.0,South,UPI,85.5
+2025-08-07,ORD0187,Food,Sandwich,4,90.0,10.0,East,Online,324.0
+2025-01-27,ORD0137,Desserts,Ice Cream,4,220.0,0.0,East,Online,880.0
+2025-06-22,ORD0200,Beverages,Cold Coffee,1,220.0,15.0,West,Card,187.0
+2025-08-13,ORD0243,Snacks,Garlic Bread,4,220.0,10.0,South,Online,792.0
+2025-12-13,ORD0146,Desserts,Cake,5,180.0,15.0,North,UPI,765.0
+2025-07-11,ORD0114,Desserts,Pastry,5,150.0,0.0,North,Card,750.0
+2025-05-06,ORD0027,Food,Sandwich,1,180.0,10.0,North,UPI,162.0
+2025-07-22,ORD0199,Beverages,Juice,2,120.0,5.0,North,Online,228.0
+2025-03-06,ORD0231,Snacks,Fries,2,180.0,0.0,West,Card,360.0
+2025-02-03,ORD0179,Food,Burger,3,220.0,0.0,South,Online,660.0
+2025-09-05,ORD0221,Snacks,Wrap,1,220.0,5.0,West,Card,209.0
+2025-12-26,ORD0220,Beverages,Juice,5,180.0,0.0,East,UPI,900.0
+2025-11-05,ORD0204,Desserts,Cake,4,60.0,0.0,East,UPI,240.0
+2025-08-02,ORD0129,Desserts,Ice Cream,5,220.0,5.0,South,Cash,1045.0
+2025-01-15,ORD0026,Beverages,Coffee,1,120.0,10.0,West,Card,108.0
+2025-12-27,ORD0001,Beverages,Juice,1,220.0,0.0,North,UPI,220.0
+2025-06-14,ORD0053,Desserts,Cake,5,150.0,15.0,North,Online,637.5
+2025-04-16,ORD0110,Food,Pasta,2,250.0,10.0,South,UPI,450.0
+2025-11-22,ORD0190,Desserts,Cake,4,120.0,5.0,South,Cash,456.0
+2025-09-30,ORD0117,Food,Burger,5,250.0,15.0,East,UPI,1062.5
+2025-10-01,ORD0006,Desserts,Cake,1,220.0,5.0,East,Cash,209.0
+2025-04-12,ORD0054,Desserts,Pastry,1,120.0,0.0,East,Cash,120.0
+2025-12-29,ORD0250,Food,Burger,1,150.0,0.0,South,UPI,150.0
+2025-06-15,ORD0252,Snacks,Wrap,1,150.0,15.0,South,Card,127.5
+2025-07-13,ORD0097,Beverages,Juice,1,220.0,15.0,West,Online,187.0
+2025-10-02,ORD0206,Snacks,Nachos,5,180.0,10.0,North,Online,810.0
+2025-08-29,ORD0184,Food,Pasta,4,220.0,0.0,East,Cash,880.0
+2025-03-04,ORD0238,Food,Sandwich,5,120.0,0.0,East,Online,600.0
+2025-04-21,ORD0227,Beverages,Cold Coffee,5,150.0,0.0,West,Online,750.0
+2025-05-12,ORD0161,Food,Sandwich,5,150.0,0.0,East,Online,750.0
+2025-12-12,ORD0101,Beverages,Cold Coffee,2,250.0,0.0,South,Cash,500.0
+2025-09-18,ORD0160,Desserts,Pastry,2,120.0,5.0,South,Online,228.0
+2025-05-14,ORD0082,Food,Pasta,5,180.0,0.0,South,Card,900.0
+2025-09-26,ORD0089,Desserts,Brownie,2,60.0,15.0,South,UPI,102.0
+2025-09-27,ORD0156,Food,Sandwich,1,220.0,5.0,North,Cash,209.0
+2025-05-24,ORD0146,Food,Sandwich,4,120.0,0.0,East,Card,480.0
+2025-05-28,ORD0149,Desserts,Pastry,5,120.0,5.0,North,UPI,570.0
+2025-11-23,ORD0099,Snacks,Nachos,5,180.0,10.0,East,Cash,810.0
+2025-07-25,ORD0105,Food,Burger,5,150.0,0.0,West,Online,750.0
+2025-02-24,ORD0003,Beverages,Cold Coffee,1,220.0,0.0,West,UPI,220.0
+2025-09-20,ORD0154,Snacks,Fries,4,150.0,0.0,North,Cash,600.0
+2025-08-04,ORD0147,Snacks,Garlic Bread,5,150.0,15.0,West,UPI,637.5
+2025-07-05,ORD0239,Desserts,Cake,4,60.0,0.0,North,Card,240.0
+2025-09-22,ORD0129,Beverages,Coffee,5,60.0,10.0,South,UPI,270.0
+2025-11-28,ORD0120,Beverages,Coffee,5,120.0,0.0,North,Online,600.0
+2025-05-01,ORD0018,Desserts,Brownie,3,250.0,10.0,North,UPI,675.0
+2025-06-03,ORD0051,Desserts,Brownie,1,250.0,0.0,North,Online,250.0
+2025-03-11,ORD0087,Beverages,Tea,3,180.0,15.0,North,Online,459.0
+2025-08-25,ORD0097,Food,Pizza,2,180.0,10.0,West,Online,324.0
+2025-05-27,ORD0093,Food,Pizza,1,120.0,5.0,North,Online,114.0
+2025-05-05,ORD0101,Snacks,Fries,1,90.0,0.0,South,UPI,90.0
+2025-09-12,ORD0197,Beverages,Coffee,4,60.0,15.0,East,Online,204.0
+2025-05-29,ORD0034,Beverages,Cold Coffee,3,120.0,0.0,West,Card,360.0
+2025-06-19,ORD0085,Beverages,Tea,3,120.0,5.0,West,Online,342.0
+2025-06-10,ORD0042,Snacks,Nachos,4,90.0,0.0,North,Online,360.0
+2025-04-05,ORD0079,Food,Sandwich,3,90.0,0.0,West,Card,270.0
+2025-02-15,ORD0175,Food,Burger,4,60.0,5.0,East,Cash,228.0
+2025-10-29,ORD0012,Beverages,Coffee,1,180.0,0.0,North,UPI,180.0
+2025-02-03,ORD0087,Beverages,Tea,5,250.0,0.0,South,UPI,1250.0
+2025-04-29,ORD0007,Desserts,Cake,3,180.0,0.0,West,Cash,540.0
+2025-09-01,ORD0244,Beverages,Coffee,1,150.0,0.0,South,Online,150.0
+2025-02-17,ORD0186,Beverages,Cold Coffee,5,120.0,5.0,North,Card,570.0
+2025-08-28,ORD0063,Snacks,Garlic Bread,4,120.0,15.0,West,Cash,408.0
+2025-09-25,ORD0051,Food,Pasta,1,60.0,0.0,West,UPI,60.0
+2025-08-30,ORD0026,Desserts,Cake,1,180.0,0.0,West,Card,180.0
+2025-04-22,ORD0121,Desserts,Pastry,1,150.0,0.0,West,Card,150.0
+2025-01-08,ORD0193,Beverages,Tea,2,60.0,5.0,West,Online,114.0
+2025-11-20,ORD0149,Snacks,Garlic Bread,1,120.0,0.0,South,Card,120.0
+2025-04-30,ORD0225,Beverages,Tea,4,90.0,5.0,North,Card,342.0
+2025-10-21,ORD0088,Snacks,Fries,3,90.0,0.0,East,Online,270.0
+2025-03-14,ORD0071,Beverages,Tea,5,180.0,0.0,North,Cash,900.0
+2025-03-01,ORD0122,Desserts,Ice Cream,4,150.0,5.0,South,Online,570.0
+2025-10-12,ORD0052,Desserts,Pastry,4,180.0,5.0,East,Cash,684.0
+2025-12-10,ORD0249,Snacks,Nachos,3,180.0,5.0,West,UPI,513.0
+2025-11-11,ORD0048,Beverages,Tea,1,250.0,10.0,South,Cash,225.0
+2025-10-02,ORD0123,Beverages,Juice,1,220.0,5.0,South,UPI,209.0
+2025-04-01,ORD0134,Food,Pasta,4,180.0,15.0,East,UPI,612.0

@@ -1,0 +1,27 @@
+order_date,order_id,category,product,quantity,unit_price,discount,region,payment_method,sales
+2025-01-06,ELC2001,Smartphones,Galaxy S24,1,64999.0,5.0,North,Card,61749.05
+2025-01-06,ELC2001,Accessories,45W Fast Charger,1,2499.0,10.0,North,Card,2249.10
+2025-01-14,ELC2002,Audio,Wireless ANC Earbuds,2,3999.0,15.0,South,UPI,6798.30
+2025-01-21,ELC2003,Laptops,Ultrabook Pro 14,1,78500.0,8.0,West,Online,72220.00
+2025-02-03,ELC2004,Smart Home,Smart Wi-Fi Plug,3,899.0,0.0,East,UPI,2697.00
+2025-02-03,ELC2004,Accessories,Mechanical Keyboard,1,4500.0,10.0,East,UPI,4050.00
+2025-02-12,ELC2005,Audio,Bluetooth Soundbar,1,8999.0,12.0,South,Card,7919.12
+2025-02-19,ELC2006,Smartphones,Pixel 8a,1,42999.0,5.0,West,Online,40849.05
+2025-03-04,ELC2007,Laptops,Gaming Laptop 15,1,92000.0,10.0,North,Card,82800.00
+2025-03-04,ELC2007,Accessories,Wireless Gaming Mouse,1,2999.0,0.0,North,Card,2999.00
+2025-03-11,ELC2008,Smart Home,Smart LED Bulb Pack,4,1299.0,5.0,East,Cash,4936.20
+2025-03-18,ELC2009,Audio,Studio Over-Ear Headphones,1,11500.0,15.0,West,UPI,9775.00
+2025-03-25,ELC2010,Smartphones,OnePlus 12R,1,39999.0,0.0,South,UPI,39999.00
+2025-04-02,ELC2011,Accessories,USB-C Hub 7-in-1,2,2199.0,10.0,North,Online,3958.20
+2025-04-09,ELC2012,Smart Home,Video Doorbell Cam,1,5499.0,8.0,West,Card,5059.08
+2025-04-16,ELC2013,Laptops,Student Laptop 14,1,48500.0,5.0,East,Online,46075.00
+2025-04-23,ELC2014,Audio,Portable Party Speaker,1,6999.0,10.0,South,Cash,6299.10
+2025-05-01,ELC2015,Accessories,20000mAh Power Bank,2,1899.0,5.0,North,UPI,3608.10
+2025-05-08,ELC2016,Smartphones,iPhone 15,1,69900.0,4.0,West,Card,67104.00
+2025-05-15,ELC2017,Smart Home,Smart Air Purifier,1,12999.0,12.0,North,Online,11439.12
+2025-05-22,ELC2018,Audio,Neckband Earphones,3,1499.0,0.0,East,UPI,4497.00
+2025-05-29,ELC2019,Accessories,Laptop Cooling Pad,2,1599.0,10.0,South,Cash,2878.20
+2025-06-05,ELC2020,Laptops,Business Ultrabook 13,1,84000.0,7.0,North,Card,78120.00
+2025-06-12,ELC2021,Smartphones,Redmi Note 13 Pro,2,24999.0,8.0,East,UPI,45998.16
+2025-06-19,ELC2022,Accessories,Ergonomic Laptop Stand,1,1799.0,0.0,West,UPI,1799.00
+2025-06-26,ELC2023,Smart Home,Robot Vacuum Cleaner,1,22999.0,15.0,South,Card,19549.15
